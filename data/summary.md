@@ -4,6 +4,7 @@
 
 | Earned (UTC) | Trophy | Type | Game |
 |---|---|---|---|
+| 2026-11-28T17:32:06Z | Strangers & Freaks | silver | Grand Theft Auto VI (PS5) |
 | 2026-11-28T00:51:34Z | Hot Together | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-27T23:12:11Z | A Classic Blitz Play | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-27T22:29:46Z | The Lone Rider | bronze | Grand Theft Auto VI (PS5) |
@@ -28,13 +29,12 @@
 | 2026-11-18T01:07:46Z | Car Enthusiast | bronze | Mafia: Definitive Edition (PS4) |
 | 2026-11-15T03:34:48Z | Not even a scratch! | bronze | RV There Yet? (PS5) |
 | 2026-11-15T03:04:53Z | Can RVs swim? | bronze | RV There Yet? (PS5) |
-| 2026-11-15T02:05:54Z | This is going well! | bronze | RV There Yet? (PS5) |
 
 ## All games
 
 | Game | Platform | Progress | Earned | Platinum |
 |---|---|---|---|---|
-| Grand Theft Auto VI | PS5 | 30% | 21 / 55 | No |
+| Grand Theft Auto VI | PS5 | 32% | 22 / 55 | No |
 | Mafia: Definitive Edition | PS4 | 70% | 34 / 44 | No |
 | RV There Yet? | PS5 | 4% | 4 / 97 | No |
 | PEAK | PS5 | 24% | 12 / 65 | No |
