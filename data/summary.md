@@ -4,6 +4,7 @@
 
 | Earned (UTC) | Trophy | Type | Game |
 |---|---|---|---|
+| 2026-12-01T00:23:51Z | Supply & Demand | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-30T15:04:38Z | Earn Cash, Not Kudos | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-29T20:21:49Z | On the Spot | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-28T23:52:13Z | Vice City, Baby! | bronze | Grand Theft Auto VI (PS5) |
@@ -28,13 +29,12 @@
 | 2026-11-22T17:47:03Z | Trust | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-22T04:56:12Z | Whip It Good | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-22T03:50:14Z | Paradise Lost | bronze | Grand Theft Auto VI (PS5) |
-| 2026-11-19T07:00:21Z | Baited My Tackle | bronze | Grand Theft Auto VI (PS5) |
 
 ## All games
 
 | Game | Platform | Progress | Earned | Platinum |
 |---|---|---|---|---|
-| Grand Theft Auto VI | PS5 | 38% | 26 / 55 | No |
+| Grand Theft Auto VI | PS5 | 40% | 27 / 55 | No |
 | Mafia: Definitive Edition | PS4 | 70% | 34 / 44 | No |
 | RV There Yet? | PS5 | 4% | 4 / 97 | No |
 | PEAK | PS5 | 24% | 12 / 65 | No |
