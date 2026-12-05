@@ -4,6 +4,8 @@
 
 | Earned (UTC) | Trophy | Type | Game |
 |---|---|---|---|
+| 2026-12-05T21:51:43Z | DWNFALL | bronze | Grand Theft Auto VI (PS5) |
+| 2026-12-05T17:48:01Z | Family Matters | bronze | Grand Theft Auto VI (PS5) |
 | 2026-12-01T00:23:51Z | Supply & Demand | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-30T15:04:38Z | Earn Cash, Not Kudos | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-29T20:21:49Z | On the Spot | bronze | Grand Theft Auto VI (PS5) |
@@ -27,14 +29,12 @@
 | 2026-11-23T04:46:28Z | T**s Ass Drug Money | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-22T19:35:11Z | Let’s Go Bowling | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-22T17:47:03Z | Trust | bronze | Grand Theft Auto VI (PS5) |
-| 2026-11-22T04:56:12Z | Whip It Good | bronze | Grand Theft Auto VI (PS5) |
-| 2026-11-22T03:50:14Z | Paradise Lost | bronze | Grand Theft Auto VI (PS5) |
 
 ## All games
 
 | Game | Platform | Progress | Earned | Platinum |
 |---|---|---|---|---|
-| Grand Theft Auto VI | PS5 | 40% | 27 / 55 | No |
+| Grand Theft Auto VI | PS5 | 42% | 29 / 55 | No |
 | Mafia: Definitive Edition | PS4 | 70% | 34 / 44 | No |
 | RV There Yet? | PS5 | 4% | 4 / 97 | No |
 | PEAK | PS5 | 24% | 12 / 65 | No |
