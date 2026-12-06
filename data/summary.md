@@ -4,6 +4,10 @@
 
 | Earned (UTC) | Trophy | Type | Game |
 |---|---|---|---|
+| 2026-12-06T21:54:09Z | Snow Storm | bronze | Grand Theft Auto VI (PS5) |
+| 2026-12-06T19:46:30Z | Top Of The World, Ma | bronze | Grand Theft Auto VI (PS5) |
+| 2026-12-06T17:36:02Z | Dime on the Dollar | bronze | Grand Theft Auto VI (PS5) |
+| 2026-12-06T16:31:24Z | Hi-Jacked | bronze | Grand Theft Auto VI (PS5) |
 | 2026-12-05T21:51:43Z | DWNFALL | bronze | Grand Theft Auto VI (PS5) |
 | 2026-12-05T17:48:01Z | Family Matters | bronze | Grand Theft Auto VI (PS5) |
 | 2026-12-01T00:23:51Z | Supply & Demand | bronze | Grand Theft Auto VI (PS5) |
@@ -25,16 +29,12 @@
 | 2026-11-25T00:25:43Z | Spin On This! | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-24T20:34:37Z | This Was No Boat Accident | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-24T18:54:55Z | Treat Yo Self | bronze | Grand Theft Auto VI (PS5) |
-| 2026-11-24T01:45:17Z | Stick Fiddler | bronze | Grand Theft Auto VI (PS5) |
-| 2026-11-23T04:46:28Z | T**s Ass Drug Money | bronze | Grand Theft Auto VI (PS5) |
-| 2026-11-22T19:35:11Z | Let’s Go Bowling | bronze | Grand Theft Auto VI (PS5) |
-| 2026-11-22T17:47:03Z | Trust | bronze | Grand Theft Auto VI (PS5) |
 
 ## All games
 
 | Game | Platform | Progress | Earned | Platinum |
 |---|---|---|---|---|
-| Grand Theft Auto VI | PS5 | 42% | 29 / 55 | No |
+| Grand Theft Auto VI | PS5 | 48% | 33 / 55 | No |
 | Mafia: Definitive Edition | PS4 | 70% | 34 / 44 | No |
 | RV There Yet? | PS5 | 4% | 4 / 97 | No |
 | PEAK | PS5 | 24% | 12 / 65 | No |
