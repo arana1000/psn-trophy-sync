@@ -4,6 +4,7 @@
 
 | Earned (UTC) | Trophy | Type | Game |
 |---|---|---|---|
+| 2026-12-06T23:36:20Z | You Gotta Know When to Get Off | gold | Grand Theft Auto VI (PS5) |
 | 2026-12-06T21:54:09Z | Snow Storm | bronze | Grand Theft Auto VI (PS5) |
 | 2026-12-06T19:46:30Z | Top Of The World, Ma | bronze | Grand Theft Auto VI (PS5) |
 | 2026-12-06T17:36:02Z | Dime on the Dollar | bronze | Grand Theft Auto VI (PS5) |
@@ -28,13 +29,12 @@
 | 2026-11-25T01:39:28Z | Personal Best | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-25T00:25:43Z | Spin On This! | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-24T20:34:37Z | This Was No Boat Accident | bronze | Grand Theft Auto VI (PS5) |
-| 2026-11-24T18:54:55Z | Treat Yo Self | bronze | Grand Theft Auto VI (PS5) |
 
 ## All games
 
 | Game | Platform | Progress | Earned | Platinum |
 |---|---|---|---|---|
-| Grand Theft Auto VI | PS5 | 48% | 33 / 55 | No |
+| Grand Theft Auto VI | PS5 | 57% | 34 / 55 | No |
 | Mafia: Definitive Edition | PS4 | 70% | 34 / 44 | No |
 | RV There Yet? | PS5 | 4% | 4 / 97 | No |
 | PEAK | PS5 | 24% | 12 / 65 | No |

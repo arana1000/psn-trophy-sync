@@ -2,11 +2,11 @@
   "game": "Grand Theft Auto VI",
   "platform": "PS5",
   "npCommunicationId": "NPWR21085_00",
-  "progressPercent": 48,
+  "progressPercent": 57,
   "earnedCounts": {
     "bronze": 32,
     "silver": 1,
-    "gold": 0,
+    "gold": 1,
     "platinum": 0
   },
   "definedCounts": {
@@ -15,12 +15,12 @@
     "gold": 2,
     "platinum": 1
   },
-  "psnLastUpdated": "2026-12-06T21:54:10Z",
-  "earnedTotal": 33,
-  "unearnedTotal": 22,
+  "psnLastUpdated": "2026-12-07T01:49:51Z",
+  "earnedTotal": 34,
+  "unearnedTotal": 21,
   "unearnedByType": {
     "platinum": 1,
-    "gold": 2,
+    "gold": 1,
     "silver": 5,
     "bronze": 14
   },
@@ -39,7 +39,7 @@
       "detail": "Beat Cal in a fishing challenge.",
       "type": "bronze",
       "earnedDateTime": "2026-11-19T07:00:21Z",
-      "rarityPercent": 19.5
+      "rarityPercent": 19.6
     },
     {
       "id": 2,
@@ -47,7 +47,7 @@
       "detail": "Complete Chapter 1.",
       "type": "bronze",
       "earnedDateTime": "2026-11-22T03:50:14Z",
-      "rarityPercent": 62.4
+      "rarityPercent": 62.5
     },
     {
       "id": 34,
@@ -55,7 +55,7 @@
       "detail": "Discover 100 vehicles.",
       "type": "bronze",
       "earnedDateTime": "2026-11-22T04:56:12Z",
-      "rarityPercent": 48.6
+      "rarityPercent": 48.9
     },
     {
       "id": 7,
@@ -63,7 +63,7 @@
       "detail": "Complete Breakfast Run.",
       "type": "bronze",
       "earnedDateTime": "2026-11-22T17:47:03Z",
-      "rarityPercent": 57
+      "rarityPercent": 57.2
     },
     {
       "id": 45,
@@ -71,7 +71,7 @@
       "detail": "Follow-through at the Kolt & Associates' bowling alley.",
       "type": "bronze",
       "earnedDateTime": "2026-11-22T19:35:11Z",
-      "rarityPercent": 24.8
+      "rarityPercent": 24.9
     },
     {
       "id": 3,
@@ -79,7 +79,7 @@
       "detail": "Complete Chapter 2.",
       "type": "bronze",
       "earnedDateTime": "2026-11-23T04:46:28Z",
-      "rarityPercent": 50.6
+      "rarityPercent": 50.9
     },
     {
       "id": 20,
@@ -95,7 +95,7 @@
       "detail": "Spend $100,000 across all shops.",
       "type": "bronze",
       "earnedDateTime": "2026-11-24T18:54:55Z",
-      "rarityPercent": 29.2
+      "rarityPercent": 29.5
     },
     {
       "id": 22,
@@ -103,7 +103,7 @@
       "detail": "Complete the final mission for Kenton.",
       "type": "bronze",
       "earnedDateTime": "2026-11-24T20:34:37Z",
-      "rarityPercent": 7.8
+      "rarityPercent": 7.9
     },
     {
       "id": 26,
@@ -111,7 +111,7 @@
       "detail": "Complete the final mission for Tyrone.",
       "type": "bronze",
       "earnedDateTime": "2026-11-25T00:25:43Z",
-      "rarityPercent": 5.4
+      "rarityPercent": 5.6
     },
     {
       "id": 46,
@@ -119,7 +119,7 @@
       "detail": "A partnership with mass appeal.",
       "type": "bronze",
       "earnedDateTime": "2026-11-25T01:39:28Z",
-      "rarityPercent": 10.6
+      "rarityPercent": 10.8
     },
     {
       "id": 28,
@@ -135,7 +135,7 @@
       "detail": "Purchase all garage properties.",
       "type": "bronze",
       "earnedDateTime": "2026-11-25T22:35:37Z",
-      "rarityPercent": 7.1
+      "rarityPercent": 7.3
     },
     {
       "id": 38,
@@ -143,7 +143,7 @@
       "detail": "Rob a jewelry store without being detected.",
       "type": "bronze",
       "earnedDateTime": "2026-11-26T18:41:44Z",
-      "rarityPercent": 6.4
+      "rarityPercent": 6.5
     },
     {
       "id": 44,
@@ -151,7 +151,7 @@
       "detail": "Smash your way out of a vehicle showroom in classic style.",
       "type": "bronze",
       "earnedDateTime": "2026-11-26T19:58:54Z",
-      "rarityPercent": 6.9
+      "rarityPercent": 7.1
     },
     {
       "id": 21,
@@ -159,7 +159,7 @@
       "detail": "Complete the final mission for Andy.",
       "type": "bronze",
       "earnedDateTime": "2026-11-26T20:27:57Z",
-      "rarityPercent": 10.4
+      "rarityPercent": 10.6
     },
     {
       "id": 42,
@@ -167,7 +167,7 @@
       "detail": "Rob an Illegal Operation belonging to each gang.",
       "type": "bronze",
       "earnedDateTime": "2026-11-27T19:19:29Z",
-      "rarityPercent": 2.9
+      "rarityPercent": 3
     },
     {
       "id": 23,
@@ -175,7 +175,7 @@
       "detail": "Complete the final mission for Billy.",
       "type": "bronze",
       "earnedDateTime": "2026-11-27T22:29:46Z",
-      "rarityPercent": 9.9
+      "rarityPercent": 10.1
     },
     {
       "id": 40,
@@ -183,7 +183,7 @@
       "detail": "Rob an Armored Truck and escape.",
       "type": "bronze",
       "earnedDateTime": "2026-11-27T23:12:11Z",
-      "rarityPercent": 3.4
+      "rarityPercent": 3.5
     },
     {
       "id": 32,
@@ -191,7 +191,7 @@
       "detail": "Lose a 4 star Wanted Level with your partner and escape the heat.",
       "type": "bronze",
       "earnedDateTime": "2026-11-28T00:51:34Z",
-      "rarityPercent": 23.1
+      "rarityPercent": 23.3
     },
     {
       "id": 24,
@@ -207,7 +207,7 @@
       "detail": "Complete The Cartel Heist.",
       "type": "bronze",
       "earnedDateTime": "2026-11-28T23:32:09Z",
-      "rarityPercent": 18.8
+      "rarityPercent": 19.1
     },
     {
       "id": 4,
@@ -215,7 +215,7 @@
       "detail": "Complete Chapter 3.",
       "type": "bronze",
       "earnedDateTime": "2026-11-28T23:52:13Z",
-      "rarityPercent": 18.6
+      "rarityPercent": 19
     },
     {
       "id": 54,
@@ -223,7 +223,7 @@
       "detail": "Register 10 vehicles to the Scooter Bros app.",
       "type": "bronze",
       "earnedDateTime": "2026-11-29T20:21:49Z",
-      "rarityPercent": 8.2
+      "rarityPercent": 8.4
     },
     {
       "id": 18,
@@ -247,7 +247,7 @@
       "detail": "Complete Child's Play.",
       "type": "bronze",
       "earnedDateTime": "2026-12-05T17:48:01Z",
-      "rarityPercent": 10.4
+      "rarityPercent": 10.6
     },
     {
       "id": 10,
@@ -255,7 +255,7 @@
       "detail": "Complete Headliners.",
       "type": "bronze",
       "earnedDateTime": "2026-12-05T21:51:43Z",
-      "rarityPercent": 8.1
+      "rarityPercent": 8.3
     },
     {
       "id": 11,
@@ -263,7 +263,7 @@
       "detail": "Complete VCIA Takedown.",
       "type": "bronze",
       "earnedDateTime": "2026-12-06T16:31:24Z",
-      "rarityPercent": 7.9
+      "rarityPercent": 8.1
     },
     {
       "id": 51,
@@ -271,7 +271,7 @@
       "detail": "Earn $250,000 laundering Marked Bills through your contacts.",
       "type": "bronze",
       "earnedDateTime": "2026-12-06T17:36:02Z",
-      "rarityPercent": 12
+      "rarityPercent": 12.3
     },
     {
       "id": 5,
@@ -279,7 +279,7 @@
       "detail": "Complete Chapter 4.",
       "type": "bronze",
       "earnedDateTime": "2026-12-06T19:46:30Z",
-      "rarityPercent": 6.7
+      "rarityPercent": 6.9
     },
     {
       "id": 12,
@@ -287,7 +287,15 @@
       "detail": "Complete Operation Savage Glory.",
       "type": "bronze",
       "earnedDateTime": "2026-12-06T21:54:09Z",
-      "rarityPercent": 6.4
+      "rarityPercent": 6.6
+    },
+    {
+      "id": 6,
+      "name": "You Gotta Know When to Get Off",
+      "detail": "Complete the final mission.",
+      "type": "gold",
+      "earnedDateTime": "2026-12-06T23:36:20Z",
+      "rarityPercent": 5.6
     }
   ]
 }
