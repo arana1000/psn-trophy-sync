@@ -4,6 +4,8 @@
 
 | Earned (UTC) | Trophy | Type | Game |
 |---|---|---|---|
+| 2026-12-07T22:49:18Z | Bad Luck, I Guess | bronze | Grand Theft Auto VI (PS5) |
+| 2026-12-07T22:37:15Z | Actions Speak Louder | bronze | Grand Theft Auto VI (PS5) |
 | 2026-12-06T23:36:20Z | You Gotta Know When to Get Off | gold | Grand Theft Auto VI (PS5) |
 | 2026-12-06T21:54:09Z | Snow Storm | bronze | Grand Theft Auto VI (PS5) |
 | 2026-12-06T19:46:30Z | Top Of The World, Ma | bronze | Grand Theft Auto VI (PS5) |
@@ -27,14 +29,12 @@
 | 2026-11-25T22:35:37Z | Little Boxes | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-25T03:42:55Z | Fair Game | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-25T01:39:28Z | Personal Best | bronze | Grand Theft Auto VI (PS5) |
-| 2026-11-25T00:25:43Z | Spin On This! | bronze | Grand Theft Auto VI (PS5) |
-| 2026-11-24T20:34:37Z | This Was No Boat Accident | bronze | Grand Theft Auto VI (PS5) |
 
 ## All games
 
 | Game | Platform | Progress | Earned | Platinum |
 |---|---|---|---|---|
-| Grand Theft Auto VI | PS5 | 57% | 34 / 55 | No |
+| Grand Theft Auto VI | PS5 | 60% | 36 / 55 | No |
 | Mafia: Definitive Edition | PS4 | 70% | 34 / 44 | No |
 | RV There Yet? | PS5 | 4% | 4 / 97 | No |
 | PEAK | PS5 | 24% | 12 / 65 | No |
