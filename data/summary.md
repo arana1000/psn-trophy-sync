@@ -4,6 +4,7 @@
 
 | Earned (UTC) | Trophy | Type | Game |
 |---|---|---|---|
+| 2026-12-31T18:23:29Z | Positive Mental Attitude | bronze | Grand Theft Auto VI (PS5) |
 | 2026-12-30T14:10:45Z | The Goodtime State | bronze | Grand Theft Auto VI (PS5) |
 | 2026-12-28T21:02:41Z | Master of None | bronze | Grand Theft Auto VI (PS5) |
 | 2026-12-18T14:59:46Z | The Truth Is Out There | bronze | Grand Theft Auto VI (PS5) |
@@ -28,13 +29,12 @@
 | 2026-11-27T23:12:11Z | A Classic Blitz Play | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-27T22:29:46Z | The Lone Rider | bronze | Grand Theft Auto VI (PS5) |
 | 2026-11-27T19:19:29Z | Pest Control | bronze | Grand Theft Auto VI (PS5) |
-| 2026-11-26T20:27:57Z | Road to Rehabilitation | bronze | Grand Theft Auto VI (PS5) |
 
 ## All games
 
 | Game | Platform | Progress | Earned | Platinum |
 |---|---|---|---|---|
-| Grand Theft Auto VI | PS5 | 68% | 41 / 55 | No |
+| Grand Theft Auto VI | PS5 | 70% | 42 / 55 | No |
 | Mafia: Definitive Edition | PS4 | 70% | 34 / 44 | No |
 | RV There Yet? | PS5 | 4% | 4 / 97 | No |
 | PEAK | PS5 | 24% | 12 / 65 | No |
